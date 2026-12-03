@@ -12,3 +12,12 @@
 Made for this game: the original theme (`source/music/original`, `tools/compose_original_theme.py`), the ground textures (`source/textures`, `tools/ground_textures.py`) and the procedural vehicles, roads and scenes in `index.html`.
 
 **Not cleared for public distribution:** `index.html` also embeds the two "Bachelor Party" film tracks and Malayalam film dialogue clips. They are copyrighted by their owners. Switch to the original theme in the menu, and remove those clips before any public or commercial release.
+
+## Provenance to confirm before any store release
+
+Per the owner (December 2026), these were not made from scratch and their licences are not yet documented:
+
+- `assets/hw_models.txt` (35 "Kochi Today" building and street models): generated or obtained via ChatGPT and other sources. Terms of the original sources are unknown.
+- The embedded `tho_*` music tracks in `index.html`: downloaded from the internet. Source and licence unknown.
+
+Until the source and licence of each is recorded here (or the item is replaced), do not publish a Play Store build. A web build on the owner's own site carries the same risk, only smaller.
