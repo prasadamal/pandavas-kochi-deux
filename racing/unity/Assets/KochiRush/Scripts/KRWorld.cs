@@ -251,7 +251,7 @@ namespace KochiRush
 
             var water = GameObject.CreatePrimitive(PrimitiveType.Plane);
             water.name = "Water";
-            Object.Destroy(water.GetComponent<Collider>());
+            Object.DestroyImmediate(water.GetComponent<Collider>());
             water.transform.SetParent(world, false);
             water.transform.position = new Vector3(0, d.water.y, 0);
             water.transform.localScale = new Vector3(d.water.size / 10f, 1f, d.water.size / 10f);
@@ -308,14 +308,14 @@ namespace KochiRush
             for (int s = -1; s <= 1; s += 2)
             {
                 var post = GameObject.CreatePrimitive(PrimitiveType.Cylinder);
-                Object.Destroy(post.GetComponent<Collider>());
+                Object.DestroyImmediate(post.GetComponent<Collider>());
                 post.name = s < 0 ? "PostL" : "PostR";
                 post.transform.SetParent(g.transform, false);
                 post.transform.localScale = new Vector3(0.5f, 3.5f, 0.5f);
                 post.GetComponent<MeshRenderer>().sharedMaterial = _gateMat;
             }
             var bar = GameObject.CreatePrimitive(PrimitiveType.Cube);
-            Object.Destroy(bar.GetComponent<Collider>());
+            Object.DestroyImmediate(bar.GetComponent<Collider>());
             bar.name = "Bar";
             bar.transform.SetParent(g.transform, false);
             bar.GetComponent<MeshRenderer>().sharedMaterial = _gateMat;

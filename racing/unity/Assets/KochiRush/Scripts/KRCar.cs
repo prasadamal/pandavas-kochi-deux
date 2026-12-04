@@ -110,7 +110,7 @@ namespace KochiRush
             foreach (float s in new[] { -0.45f, 0.45f })
             {
                 var f = GameObject.CreatePrimitive(PrimitiveType.Capsule);
-                Destroy(f.GetComponent<Collider>());
+                DestroyImmediate(f.GetComponent<Collider>());
                 f.transform.SetParent(transform, false);
                 f.transform.localPosition = new Vector3(s, 0.36f, rearZ - 0.4f);
                 f.transform.localRotation = Quaternion.Euler(90f, 0f, 0f);
