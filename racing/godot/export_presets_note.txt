@@ -1,0 +1,2 @@
+When you export, add "*.json" to Resources > "Filters to export non-resource files",
+so data/world.json is packed into the build.

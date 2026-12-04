@@ -1,0 +1,20 @@
+# Godot
+godot/.godot/
+# Unity
+unity/[Ll]ibrary/
+unity/[Tt]emp/
+unity/[Ll]ogs/
+unity/[Oo]bj/
+unity/[Bb]uild/
+unity/[Uu]ser[Ss]ettings/
+unity/*.csproj
+unity/*.sln
+# Unreal
+unreal/Binaries/
+unreal/Intermediate/
+unreal/Saved/
+unreal/DerivedDataCache/
+unreal/.vs/
+unreal/*.sln
+# Python
+__pycache__/
